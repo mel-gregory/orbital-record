@@ -1297,7 +1297,31 @@
    },
    "sha256_record_json_gz": "3fb2d62993872984f10bc895972bf18d99ce357e59ea545bb6b71b1f714f532a",
    "record_json_gz_bytes": 31016158
+  },
+  {
+   "day": "2026-12-06",
+   "counts": {
+    "events": 35808,
+    "readings": 97210,
+    "event_products": 0,
+    "tle_snapshots": 0,
+    "catalog_snapshots": 0,
+    "feed_runs": 1994,
+    "quarantine": 1,
+    "event_link_groups": 55,
+    "event_link_members": 110,
+    "event_link_pairs": 55,
+    "event_link_observations": 0,
+    "event_observations": 0,
+    "observation_attempts": 0,
+    "observer_runs": 192,
+    "board_messages": 144,
+    "stations": 137714,
+    "sources": 21
+   },
+   "sha256_record_json_gz": "524fc52d4275a753abda279d18a4273bc1b7ab0d895d5ecd2029fd805673ee4a",
+   "record_json_gz_bytes": 14755887
   }
  ],
- "updated_at": "2026-12-06T01:23:42.522700+00:00"
+ "updated_at": "2026-12-07T00:26:06.059664+00:00"
 }
