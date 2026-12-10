@@ -1345,7 +1345,55 @@
    },
    "sha256_record_json_gz": "1e81ff6270842d8c4861c7d890d166597cafddc2b74837f35e30348bd76beaad",
    "record_json_gz_bytes": 11161100
+  },
+  {
+   "day": "2026-12-08",
+   "counts": {
+    "events": 51015,
+    "readings": 46215,
+    "event_products": 0,
+    "tle_snapshots": 0,
+    "catalog_snapshots": 0,
+    "feed_runs": 1992,
+    "quarantine": 1,
+    "event_link_groups": 37,
+    "event_link_members": 74,
+    "event_link_pairs": 37,
+    "event_link_observations": 0,
+    "event_observations": 0,
+    "observation_attempts": 0,
+    "observer_runs": 191,
+    "board_messages": 144,
+    "stations": 137714,
+    "sources": 21
+   },
+   "sha256_record_json_gz": "849fee69cacc24f61e69a58654e7091c4a64432c9afb8b07fff1c01a989c57a4",
+   "record_json_gz_bytes": 11399527
+  },
+  {
+   "day": "2026-12-09",
+   "counts": {
+    "events": 48442,
+    "readings": 54013,
+    "event_products": 0,
+    "tle_snapshots": 0,
+    "catalog_snapshots": 0,
+    "feed_runs": 1989,
+    "quarantine": 1,
+    "event_link_groups": 54,
+    "event_link_members": 108,
+    "event_link_pairs": 54,
+    "event_link_observations": 0,
+    "event_observations": 0,
+    "observation_attempts": 0,
+    "observer_runs": 192,
+    "board_messages": 144,
+    "stations": 137714,
+    "sources": 21
+   },
+   "sha256_record_json_gz": "46dfb0d1cfd092b74447a029c5ba0ac0ecd893af5ab39c0e7b3b147e73692489",
+   "record_json_gz_bytes": 11751343
   }
  ],
- "updated_at": "2026-12-08T00:24:30.876471+00:00"
+ "updated_at": "2026-12-10T00:27:35.946556+00:00"
 }
