@@ -1,0 +1,47 @@
+{
+ "day": "2026-12-14",
+ "exported_at": "2026-12-15T00:23:52.558564+00:00",
+ "source_url": "https://orbital-ingest-worker-production.up.railway.app/record.json?day=2026-12-14",
+ "record_start": "2026-10-13T19:17:32.267762+00:00",
+ "counts": {
+  "events": 53973,
+  "readings": 50079,
+  "event_products": 0,
+  "tle_snapshots": 0,
+  "catalog_snapshots": 0,
+  "feed_runs": 1966,
+  "quarantine": 1,
+  "event_link_groups": 38,
+  "event_link_members": 76,
+  "event_link_pairs": 38,
+  "event_link_observations": 0,
+  "event_observations": 0,
+  "observation_attempts": 0,
+  "observer_runs": 192,
+  "board_messages": 144,
+  "stations": 137714,
+  "sources": 21
+ },
+ "events_by_source": {
+  "emsc": 167,
+  "usgs": 57,
+  "firms": 53745,
+  "eonet": 4
+ },
+ "readings_by_source": {
+  "swpc": 5620,
+  "glm": 8644,
+  "grid_power": 312,
+  "noaa_coops": 7097,
+  "ndbc": 5800,
+  "usgs_nwis": 1185,
+  "igra": 849,
+  "ghcn": 20572
+ },
+ "quarantine_by_reason": {
+  "implausible_timestamp": 1
+ },
+ "sha256_record_json": "48accbf7861e06932855f3a9a7e94b333d81733a0be197425851b283091d746a",
+ "sha256_record_json_gz": "3bd06218f267af8a0add029d26aa251913b2f4168129d6116e8ad571620a55dd",
+ "record_json_gz_bytes": 11829174
+}
