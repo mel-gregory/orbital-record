@@ -1825,7 +1825,31 @@
    },
    "sha256_record_json_gz": "34320dccb9f5a398efc42a2e0e5e9da7e5960578451f2991635bbd7d5513ca95",
    "record_json_gz_bytes": 9647740
+  },
+  {
+   "day": "2026-12-28",
+   "counts": {
+    "events": 33390,
+    "readings": 159945,
+    "event_products": 0,
+    "tle_snapshots": 0,
+    "catalog_snapshots": 0,
+    "feed_runs": 1967,
+    "quarantine": 0,
+    "event_link_groups": 34,
+    "event_link_members": 68,
+    "event_link_pairs": 34,
+    "event_link_observations": 0,
+    "event_observations": 0,
+    "observation_attempts": 0,
+    "observer_runs": 192,
+    "board_messages": 144,
+    "stations": 137714,
+    "sources": 21
+   },
+   "sha256_record_json_gz": "5d6d394e9e172377c4f09cb5cd67ce4930dcca5c1af04f80c9aa7954c0ed1c4a",
+   "record_json_gz_bytes": 15083861
   }
  ],
- "updated_at": "2026-12-28T00:23:08.943442+00:00"
+ "updated_at": "2026-12-29T00:26:40.837105+00:00"
 }
